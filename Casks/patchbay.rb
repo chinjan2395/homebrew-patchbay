@@ -2,8 +2,7 @@ cask "patchbay" do
   version "0.2.3"
   sha256 "101e3cd7502842bfc5940c56806f4495140d31b86f9a11ef82ae8adb29c21eca"
 
-  url "https://github.com/chinjan2395/patchbay-releases/releases/download/v#{version}/Patchbay_#{version}_aarch64.dmg",
-      verified: "github.com/chinjan2395/patchbay-releases/"
+  url "https://github.com/chinjan2395/patchbay-releases/releases/download/v#{version}/Patchbay_#{version}_aarch64.dmg"
   name "Patchbay"
   desc "Run Claude Code, Codex and Gemini CLI sessions as panes in one window"
   homepage "https://patchbay.build/"
