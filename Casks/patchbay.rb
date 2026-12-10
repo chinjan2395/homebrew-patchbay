@@ -1,6 +1,6 @@
 cask "patchbay" do
-  version "0.2.4"
-  sha256 "f5358667ac4a07c29cb0a003ae9e54b8af2c7c84df2435c93a747029e19f1d88"
+  version "0.2.5"
+  sha256 "61c6f2de1a3e1d79e505bc6ab4856e24db9ad88e68f9ee3800004d38ee86cdf9"
 
   url "https://github.com/chinjan2395/patchbay-releases/releases/download/v#{version}/Patchbay_#{version}_aarch64.dmg"
   name "Patchbay"
