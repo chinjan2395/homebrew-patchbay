@@ -1,17 +1,23 @@
-# homebrew-patchbay
+# homebrew-patchbay (moved)
 
-Homebrew tap for [Patchbay](https://patchbay.build/), a macOS app that runs Claude Code, Codex and Gemini CLI sessions as panes in one window.
+Patchbay's Homebrew tap has moved to **`patchbay-build/patchbay`**. This tap no longer carries the cask.
+
+**If you installed Patchbay with Homebrew from this tap**, run these three commands to move over. Patchbay itself updates from inside the app, so nothing stops working if you skip this; Homebrew just won't know about new versions.
 
 ```sh
-brew tap chinjan2395/patchbay
-brew trust --cask chinjan2395/patchbay/patchbay
-brew install --cask chinjan2395/patchbay/patchbay
+brew tap patchbay-build/patchbay
+brew trust --cask patchbay-build/patchbay/patchbay
+brew reinstall --cask patchbay-build/patchbay/patchbay
 ```
 
-Homebrew asks you to trust any cask that does not come from its official taps (`brew trust`); that is the second line. Nothing installs until you run the third.
+Reinstalling replaces the app file with the current version. Your workspaces and settings live outside the app and are not touched. You can then run `brew untap` on this tap.
 
-Apple silicon, macOS 13 (Ventura) or later. The build is signed with an Apple Developer ID and notarized by Apple.
+**New install:**
 
-- Patchbay updates itself from inside the app (`auto_updates true`), so `brew upgrade` is rarely needed; `brew upgrade --cask chinjan2395/patchbay/patchbay` still works.
-- `brew uninstall --cask chinjan2395/patchbay/patchbay` removes the app. `brew uninstall --zap --cask chinjan2395/patchbay/patchbay` also removes its data, logs, caches and preferences.
-- `Casks/patchbay.rb` is updated by `.github/workflows/update-cask.yml` every six hours to match the latest published release. Edit nothing by hand.
+```sh
+brew tap patchbay-build/patchbay
+brew trust --cask patchbay-build/patchbay/patchbay
+brew install --cask patchbay-build/patchbay/patchbay
+```
+
+More at [patchbay.build/install](https://patchbay.build/install).
